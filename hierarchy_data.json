@@ -1,0 +1,3168 @@
+{
+  "id": 420,
+  "name": "Higher taxon / 高级分类单元",
+  "children": [
+    {
+      "id": 266,
+      "name": "Coccyzus / 美洲鹃属",
+      "children": [
+        {
+          "id": 267,
+          "name": "Calypte / 安娜蜂鸟属",
+          "children": [
+            {
+              "id": 371,
+              "name": "Lari / 鸥亚目",
+              "children": [
+                {
+                  "id": 400,
+                  "name": "Parent of Hirundo / 家燕属的父级",
+                  "children": [
+                    {
+                      "id": 377,
+                      "name": "Hirundo / 家燕属",
+                      "children": [
+                        {
+                          "id": 292,
+                          "name": "Passer / 麻雀属",
+                          "children": [
+                            {
+                              "id": 46,
+                              "name": "[046] Gadwall / 赤膀鸭",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[046] Gadwall / 赤膀鸭 (1)"
+                            },
+                            {
+                              "id": 87,
+                              "name": "[087] Mallard / 绿头鸭",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[087] Mallard / 绿头鸭 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Passer / 麻雀属 (2)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Hirundo / 家燕属 (2)"
+                    },
+                    {
+                      "id": 401,
+                      "name": "Taxonomic group / 分类群",
+                      "children": [
+                        {
+                          "id": 239,
+                          "name": "Corvidae / 鸦科",
+                          "children": [
+                            {
+                              "id": 90,
+                              "name": "[090] Red breasted Merganser / 红胸秋沙鸭",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[090] Red breasted Merganser / 红胸秋沙鸭 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Corvidae / 鸦科 (1)"
+                        },
+                        {
+                          "id": 293,
+                          "name": "Icteria / 黄胸鹀属",
+                          "children": [
+                            {
+                              "id": 89,
+                              "name": "[089] Hooded Merganser / 冠秋沙鸭",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[089] Hooded Merganser / 冠秋沙鸭 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Icteria / 黄胸鹀属 (1)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Taxonomic group / 分类群 (2)"
+                    }
+                  ],
+                  "species_count": 4,
+                  "display_name": "Parent of Hirundo / 家燕属的父级 (4)"
+                }
+              ],
+              "species_count": 4,
+              "display_name": "Lari / 鸥亚目 (4)"
+            }
+          ],
+          "species_count": 4,
+          "display_name": "Calypte / 安娜蜂鸟属 (4)"
+        }
+      ],
+      "species_count": 4,
+      "display_name": "Coccyzus / 美洲鹃属 (4)"
+    },
+    {
+      "id": 348,
+      "name": "Stercorariidae / 贼鸥科",
+      "children": [
+        {
+          "id": 230,
+          "name": "Halcyon",
+          "children": [
+            {
+              "id": 231,
+              "name": "Pelecanidae / 鹈鹕科",
+              "children": [
+                {
+                  "id": 238,
+                  "name": "Laniidae",
+                  "children": [
+                    {
+                      "id": 398,
+                      "name": "Higher taxon / 高级分类单元",
+                      "children": [
+                        {
+                          "id": 103,
+                          "name": "[103] Sayornis / 黑头霸鹟",
+                          "children": [],
+                          "species_count": 1,
+                          "display_name": "[103] Sayornis / 黑头霸鹟 (1)"
+                        },
+                        {
+                          "id": 228,
+                          "name": "Coraciiformes / 佛法僧目",
+                          "children": [
+                            {
+                              "id": 38,
+                              "name": "[038] Great Crested Flycatcher / 冠霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[038] Great Crested Flycatcher / 冠霸鹟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Coraciiformes / 佛法僧目 (1)"
+                        },
+                        {
+                          "id": 265,
+                          "name": "Riparia / 沙燕属",
+                          "children": [
+                            {
+                              "id": 41,
+                              "name": "[041] Scissor tailed Flycatcher / 剪尾霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[041] Scissor tailed Flycatcher / 剪尾霸鹟 (1)"
+                            },
+                            {
+                              "id": 77,
+                              "name": "[077] Tropical Kingbird / 热带王霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[077] Tropical Kingbird / 热带王霸鹟 (1)"
+                            },
+                            {
+                              "id": 78,
+                              "name": "[078] Gray Kingbird / 灰王霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[078] Gray Kingbird / 灰王霸鹟 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Riparia / 沙燕属 (3)"
+                        },
+                        {
+                          "id": 354,
+                          "name": "Sturnidae / 椋鸟科",
+                          "children": [
+                            {
+                              "id": 42,
+                              "name": "[042] Vermilion Flycatcher / 朱霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[042] Vermilion Flycatcher / 朱霸鹟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Sturnidae / 椋鸟科 (1)"
+                        },
+                        {
+                          "id": 381,
+                          "name": "Mimus / 嘲鸫属",
+                          "children": [
+                            {
+                              "id": 37,
+                              "name": "[037] Acadian Flycatcher / 阿卡迪亚霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[037] Acadian Flycatcher / 阿卡迪亚霸鹟 (1)"
+                            },
+                            {
+                              "id": 39,
+                              "name": "[039] Least Flycatcher / 小霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[039] Least Flycatcher / 小霸鹟 (1)"
+                            },
+                            {
+                              "id": 43,
+                              "name": "[043] Yellow bellied Flycatcher / 黄腹霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[043] Yellow bellied Flycatcher / 黄腹霸鹟 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Mimus / 嘲鸫属 (3)"
+                        },
+                        {
+                          "id": 407,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 40,
+                              "name": "[040] Olive sided Flycatcher / 橄榄侧霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[040] Olive sided Flycatcher / 橄榄侧霸鹟 (1)"
+                            },
+                            {
+                              "id": 102,
+                              "name": "[102] Western Wood Pewee / 西绿霸鹟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[102] Western Wood Pewee / 西绿霸鹟 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Higher taxon / 高级分类单元 (2)"
+                        }
+                      ],
+                      "species_count": 11,
+                      "display_name": "Higher taxon / 高级分类单元 (11)"
+                    }
+                  ],
+                  "species_count": 11,
+                  "display_name": "Laniidae (11)"
+                }
+              ],
+              "species_count": 11,
+              "display_name": "Pelecanidae / 鹈鹕科 (11)"
+            },
+            {
+              "id": 232,
+              "name": "Pelecanus / 鹈鹕属",
+              "children": [
+                {
+                  "id": 295,
+                  "name": "Pinicola",
+                  "children": [
+                    {
+                      "id": 296,
+                      "name": "Megaceryle / 冠鱼狗属",
+                      "children": [
+                        {
+                          "id": 308,
+                          "name": "Menuroidea",
+                          "children": [
+                            {
+                              "id": 185,
+                              "name": "[185] Bohemian Waxwing / 波西米亚太平鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[185] Bohemian Waxwing / 波西米亚太平鸟 (1)"
+                            },
+                            {
+                              "id": 186,
+                              "name": "[186] Cedar Waxwing / 雪松太平鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[186] Cedar Waxwing / 雪松太平鸟 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Menuroidea (2)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Megaceryle / 冠鱼狗属 (2)"
+                    },
+                    {
+                      "id": 297,
+                      "name": "Spizelloides / 美洲树雀属",
+                      "children": [
+                        {
+                          "id": 335,
+                          "name": "Halcyoninae",
+                          "children": [
+                            {
+                              "id": 134,
+                              "name": "[134] Cape Glossy Starling / 丽椋鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[134] Cape Glossy Starling / 丽椋鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Halcyoninae (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Spizelloides / 美洲树雀属 (1)"
+                    },
+                    {
+                      "id": 298,
+                      "name": "Melospiza / 歌雀属",
+                      "children": [
+                        {
+                          "id": 336,
+                          "name": "Eremophila",
+                          "children": [
+                            {
+                              "id": 19,
+                              "name": "[019] Gray Catbird / 灰嘲鸫",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[019] Gray Catbird / 灰嘲鸫 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Eremophila (1)"
+                        },
+                        {
+                          "id": 342,
+                          "name": "Bombycilla / 太平鸟属",
+                          "children": [
+                            {
+                              "id": 150,
+                              "name": "[150] Sage Thrasher / 鼠灰矢嘲鸫",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[150] Sage Thrasher / 鼠灰矢嘲鸫 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Bombycilla / 太平鸟属 (1)"
+                        },
+                        {
+                          "id": 343,
+                          "name": "Larus / 鸥属",
+                          "children": [
+                            {
+                              "id": 91,
+                              "name": "[091] Mockingbird / 嘲鸫",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[091] Mockingbird / 嘲鸫 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Larus / 鸥属 (1)"
+                        },
+                        {
+                          "id": 344,
+                          "name": "Toxostoma / 矢嘲鸫属",
+                          "children": [
+                            {
+                              "id": 149,
+                              "name": "[149] Brown Thrasher / 褐矢嘲鸫",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[149] Brown Thrasher / 褐矢嘲鸫 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Toxostoma / 矢嘲鸫属 (1)"
+                        }
+                      ],
+                      "species_count": 4,
+                      "display_name": "Melospiza / 歌雀属 (4)"
+                    }
+                  ],
+                  "species_count": 7,
+                  "display_name": "Pinicola (7)"
+                },
+                {
+                  "id": 324,
+                  "name": "Thryomanes / 贝氏鹪鹩属",
+                  "children": [
+                    {
+                      "id": 244,
+                      "name": "Procellariiformes",
+                      "children": [
+                        {
+                          "id": 245,
+                          "name": "Passeriformes / 雀形目",
+                          "children": [
+                            {
+                              "id": 14,
+                              "name": "[014] Indigo Bunting / 靛蓝彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[014] Indigo Bunting / 靛蓝彩鹀 (1)"
+                            },
+                            {
+                              "id": 15,
+                              "name": "[015] Lazuli Bunting / 丽色彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[015] Lazuli Bunting / 丽色彩鹀 (1)"
+                            },
+                            {
+                              "id": 16,
+                              "name": "[016] Painted Bunting / 彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[016] Painted Bunting / 彩鹀 (1)"
+                            },
+                            {
+                              "id": 54,
+                              "name": "[054] Blue Grosbeak / 蓝彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[054] Blue Grosbeak / 蓝彩鹀 (1)"
+                            }
+                          ],
+                          "species_count": 4,
+                          "display_name": "Passeriformes / 雀形目 (4)"
+                        },
+                        {
+                          "id": 246,
+                          "name": "Anseriformes / 雁形目",
+                          "children": [
+                            {
+                              "id": 17,
+                              "name": "[017] Cardinal / 主红雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[017] Cardinal / 主红雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Anseriformes / 雁形目 (1)"
+                        },
+                        {
+                          "id": 247,
+                          "name": "Caprimulgiformes / 夜鹰目",
+                          "children": [
+                            {
+                              "id": 57,
+                              "name": "[057] Rose breasted Grosbeak / 玫胸彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[057] Rose breasted Grosbeak / 玫胸彩鹀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Caprimulgiformes / 夜鹰目 (1)"
+                        },
+                        {
+                          "id": 248,
+                          "name": "Charadriiformes / 鸻形目",
+                          "children": [
+                            {
+                              "id": 139,
+                              "name": "[139] Scarlet Tanager / 猩红唐加拉雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[139] Scarlet Tanager / 猩红唐加拉雀 (1)"
+                            },
+                            {
+                              "id": 140,
+                              "name": "[140] Summer Tanager / 夏唐加拉雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[140] Summer Tanager / 夏唐加拉雀 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Charadriiformes / 鸻形目 (2)"
+                        }
+                      ],
+                      "species_count": 8,
+                      "display_name": "Procellariiformes (8)"
+                    },
+                    {
+                      "id": 271,
+                      "name": "Thalasseus / 凤头燕鸥属",
+                      "children": [
+                        {
+                          "id": 272,
+                          "name": "Cepphus / 海鸠属",
+                          "children": [
+                            {
+                              "id": 85,
+                              "name": "[085] Horned Lark / 角百灵",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[085] Horned Lark / 角百灵 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Cepphus / 海鸠属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Thalasseus / 凤头燕鸥属 (1)"
+                    },
+                    {
+                      "id": 325,
+                      "name": "Petrochelidon / 崖燕属",
+                      "children": [
+                        {
+                          "id": 278,
+                          "name": "Nucifraga / 星鸦属",
+                          "children": [
+                            {
+                              "id": 88,
+                              "name": "[088] Western Meadowlark / 西草地鹨",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[088] Western Meadowlark / 西草地鹨 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Nucifraga / 星鸦属 (1)"
+                        },
+                        {
+                          "id": 310,
+                          "name": "Sylvioidea",
+                          "children": [
+                            {
+                              "id": 12,
+                              "name": "[012] Yellow headed Blackbird / 黄头黑鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[012] Yellow headed Blackbird / 黄头黑鹂 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Sylvioidea (1)"
+                        },
+                        {
+                          "id": 340,
+                          "name": "Mniotilta",
+                          "children": [
+                            {
+                              "id": 49,
+                              "name": "[049] Boat tailed Grackle / 船尾拟八哥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[049] Boat tailed Grackle / 船尾拟八哥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Mniotilta (1)"
+                        },
+                        {
+                          "id": 351,
+                          "name": "Chlidonias / 浮鸥属",
+                          "children": [
+                            {
+                              "id": 95,
+                              "name": "[095] Baltimore Oriole / 巴尔的摩黄鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[095] Baltimore Oriole / 巴尔的摩黄鹂 (1)"
+                            },
+                            {
+                              "id": 96,
+                              "name": "[096] Hooded Oriole / 橙头黄鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[096] Hooded Oriole / 橙头黄鹂 (1)"
+                            },
+                            {
+                              "id": 97,
+                              "name": "[097] Orchard Oriole / 果园黄鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[097] Orchard Oriole / 果园黄鹂 (1)"
+                            },
+                            {
+                              "id": 98,
+                              "name": "[098] Scott Oriole / 斯氏黄鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[098] Scott Oriole / 斯氏黄鹂 (1)"
+                            }
+                          ],
+                          "species_count": 4,
+                          "display_name": "Chlidonias / 浮鸥属 (4)"
+                        },
+                        {
+                          "id": 356,
+                          "name": "Geothlypis / 地莺属",
+                          "children": [
+                            {
+                              "id": 9,
+                              "name": "[009] Brewer Blackbird / 布氏拟鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[009] Brewer Blackbird / 布氏拟鹂 (1)"
+                            },
+                            {
+                              "id": 11,
+                              "name": "[011] Rusty Blackbird / 锈色黑鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[011] Rusty Blackbird / 锈色黑鹂 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Geothlypis / 地莺属 (2)"
+                        },
+                        {
+                          "id": 368,
+                          "name": "Dumetella / 灰嘲鸫属",
+                          "children": [
+                            {
+                              "id": 26,
+                              "name": "[026] Bronzed Cowbird / 青铜牛鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[026] Bronzed Cowbird / 青铜牛鹂 (1)"
+                            },
+                            {
+                              "id": 27,
+                              "name": "[027] Shiny Cowbird / 辉牛鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[027] Shiny Cowbird / 辉牛鹂 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Dumetella / 灰嘲鸫属 (2)"
+                        },
+                        {
+                          "id": 406,
+                          "name": "Parent of Agelaius phoeniceus / Agelaius phoeniceus的父级",
+                          "children": [
+                            {
+                              "id": 10,
+                              "name": "[010] Red winged Blackbird / 红翅黑鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[010] Red winged Blackbird / 红翅黑鹂 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Agelaius phoeniceus / Agelaius phoeniceus的父级 (1)"
+                        },
+                        {
+                          "id": 419,
+                          "name": "Parent of Dolichonyx oryzivorus / Dolichonyx oryzivorus的父级",
+                          "children": [
+                            {
+                              "id": 13,
+                              "name": "[013] Bobolink / 稻鹂",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[013] Bobolink / 稻鹂 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Dolichonyx oryzivorus / Dolichonyx oryzivorus的父级 (1)"
+                        }
+                      ],
+                      "species_count": 13,
+                      "display_name": "Petrochelidon / 崖燕属 (13)"
+                    },
+                    {
+                      "id": 326,
+                      "name": "Podilymbus / 小䴙䴘属",
+                      "children": [
+                        {
+                          "id": 270,
+                          "name": "Phalacrocoracidae / 鸬鹚科",
+                          "children": [
+                            {
+                              "id": 48,
+                              "name": "[048] European Goldfinch / 欧洲金翅雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[048] European Goldfinch / 欧洲金翅雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Phalacrocoracidae / 鸬鹚科 (1)"
+                        },
+                        {
+                          "id": 273,
+                          "name": "Picidae / 啄木鸟科",
+                          "children": [
+                            {
+                              "id": 35,
+                              "name": "[035] Purple Finch / 紫朱雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[035] Purple Finch / 紫朱雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Picidae / 啄木鸟科 (1)"
+                        },
+                        {
+                          "id": 355,
+                          "name": "Limnothlypis",
+                          "children": [
+                            {
+                              "id": 34,
+                              "name": "[034] Gray crowned Rosy Finch / 灰头朱雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[034] Gray crowned Rosy Finch / 灰头朱雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Limnothlypis (1)"
+                        },
+                        {
+                          "id": 373,
+                          "name": "Dryobates",
+                          "children": [
+                            {
+                              "id": 55,
+                              "name": "[055] Evening Grosbeak / 黄昏彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[055] Evening Grosbeak / 黄昏彩鹀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Dryobates (1)"
+                        },
+                        {
+                          "id": 378,
+                          "name": "Merginae",
+                          "children": [
+                            {
+                              "id": 56,
+                              "name": "[056] Pine Grosbeak / 松彩鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[056] Pine Grosbeak / 松彩鹀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Merginae (1)"
+                        },
+                        {
+                          "id": 414,
+                          "name": "Parent of Spinus tristis / Spinus tristis的父级",
+                          "children": [
+                            {
+                              "id": 47,
+                              "name": "[047] American Goldfinch / 美洲金翅雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[047] American Goldfinch / 美洲金翅雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Spinus tristis / Spinus tristis的父级 (1)"
+                        }
+                      ],
+                      "species_count": 6,
+                      "display_name": "Podilymbus / 小䴙䴘属 (6)"
+                    },
+                    {
+                      "id": 327,
+                      "name": "Dryocopus / 黑啄木鸟属",
+                      "children": [
+                        {
+                          "id": 337,
+                          "name": "Piranga / 唐加拉雀属",
+                          "children": [
+                            {
+                              "id": 94,
+                              "name": "[094] White breasted Nuthatch / 白胸鳾",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[094] White breasted Nuthatch / 白胸鳾 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Piranga / 唐加拉雀属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Dryocopus / 黑啄木鸟属 (1)"
+                    },
+                    {
+                      "id": 328,
+                      "name": "Sterna / 燕鸥属",
+                      "children": [
+                        {
+                          "id": 410,
+                          "name": "Parent of Passer domesticus / Passer domesticus的父级",
+                          "children": [
+                            {
+                              "id": 118,
+                              "name": "[118] House Sparrow / 家麻雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[118] House Sparrow / 家麻雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Passer domesticus / Passer domesticus的父级 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Sterna / 燕鸥属 (1)"
+                    },
+                    {
+                      "id": 329,
+                      "name": "Anatidae / 鸭科",
+                      "children": [
+                        {
+                          "id": 307,
+                          "name": "Setophaga / 林莺属",
+                          "children": [
+                            {
+                              "id": 104,
+                              "name": "[104] American Pipit / 美洲鹨",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[104] American Pipit / 美洲鹨 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Setophaga / 林莺属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Anatidae / 鸭科 (1)"
+                    },
+                    {
+                      "id": 330,
+                      "name": "Protonotaria / 蛋白森莺属",
+                      "children": [
+                        {
+                          "id": 299,
+                          "name": "Passerella / 狐雀属",
+                          "children": [
+                            {
+                              "id": 20,
+                              "name": "[020] Yellow breasted Chat / 黄胸鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[020] Yellow breasted Chat / 黄胸鹀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Passerella / 狐雀属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Protonotaria / 蛋白森莺属 (1)"
+                    },
+                    {
+                      "id": 331,
+                      "name": "Xanthocephalus / 黄头鹂属",
+                      "children": [
+                        {
+                          "id": 207,
+                          "name": "Contopus / 绿霸鹟属",
+                          "children": [
+                            {
+                              "id": 115,
+                              "name": "[115] Brewer Sparrow / 布氏雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[115] Brewer Sparrow / 布氏雀鹀 (1)"
+                            },
+                            {
+                              "id": 116,
+                              "name": "[116] Chipping Sparrow / 削雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[116] Chipping Sparrow / 削雀鹀 (1)"
+                            },
+                            {
+                              "id": 117,
+                              "name": "[117] Clay colored Sparrow / 灰雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[117] Clay colored Sparrow / 灰雀鹀 (1)"
+                            },
+                            {
+                              "id": 119,
+                              "name": "[119] Field Sparrow / 田雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[119] Field Sparrow / 田雀鹀 (1)"
+                            }
+                          ],
+                          "species_count": 4,
+                          "display_name": "Contopus / 绿霸鹟属 (4)"
+                        },
+                        {
+                          "id": 249,
+                          "name": "Trochiliformes / 蜂鸟目",
+                          "children": [
+                            {
+                              "id": 21,
+                              "name": "[021] Eastern Towhee / 东方唧鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[021] Eastern Towhee / 东方唧鹀 (1)"
+                            },
+                            {
+                              "id": 148,
+                              "name": "[148] Green tailed Towhee / 绿尾唧鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[148] Green tailed Towhee / 绿尾唧鹀 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Trochiliformes / 蜂鸟目 (2)"
+                        },
+                        {
+                          "id": 264,
+                          "name": "Rissa / 三趾鸥属",
+                          "children": [
+                            {
+                              "id": 114,
+                              "name": "[114] Black throated Sparrow / 黑喉雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[114] Black throated Sparrow / 黑喉雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Rissa / 三趾鸥属 (1)"
+                        },
+                        {
+                          "id": 339,
+                          "name": "Pheucticus",
+                          "children": [
+                            {
+                              "id": 122,
+                              "name": "[122] Harris Sparrow / 哈氏雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[122] Harris Sparrow / 哈氏雀鹀 (1)"
+                            },
+                            {
+                              "id": 132,
+                              "name": "[132] White crowned Sparrow / 白冠雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[132] White crowned Sparrow / 白冠雀鹀 (1)"
+                            },
+                            {
+                              "id": 133,
+                              "name": "[133] White throated Sparrow / 白喉雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[133] White throated Sparrow / 白喉雀鹀 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Pheucticus (3)"
+                        },
+                        {
+                          "id": 369,
+                          "name": "Oreoscoptes",
+                          "children": [
+                            {
+                              "id": 76,
+                              "name": "[076] Dark eyed Junco / 暗眼灯草鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[076] Dark eyed Junco / 暗眼灯草鹀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Oreoscoptes (1)"
+                        },
+                        {
+                          "id": 382,
+                          "name": "Haemorhous / 紫朱雀属",
+                          "children": [
+                            {
+                              "id": 131,
+                              "name": "[131] Vesper Sparrow / 陵雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[131] Vesper Sparrow / 陵雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Haemorhous / 紫朱雀属 (1)"
+                        },
+                        {
+                          "id": 383,
+                          "name": "Mimidae / 嘲鸫科",
+                          "children": [
+                            {
+                              "id": 127,
+                              "name": "[127] Savannah Sparrow / 稀树草雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[127] Savannah Sparrow / 稀树草雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Mimidae / 嘲鸫科 (1)"
+                        },
+                        {
+                          "id": 384,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 113,
+                              "name": "[113] Baird Sparrow / 贝氏雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[113] Baird Sparrow / 贝氏雀鹀 (1)"
+                            },
+                            {
+                              "id": 121,
+                              "name": "[121] Grasshopper Sparrow / 蝗雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[121] Grasshopper Sparrow / 蝗雀 (1)"
+                            },
+                            {
+                              "id": 123,
+                              "name": "[123] Henslow Sparrow / 亨氏雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[123] Henslow Sparrow / 亨氏雀鹀 (1)"
+                            },
+                            {
+                              "id": 124,
+                              "name": "[124] Le Conte Sparrow / 勒氏雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[124] Le Conte Sparrow / 勒氏雀鹀 (1)"
+                            },
+                            {
+                              "id": 126,
+                              "name": "[126] Nelson Sharp tailed Sparrow / 尖尾雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[126] Nelson Sharp tailed Sparrow / 尖尾雀鹀 (1)"
+                            },
+                            {
+                              "id": 128,
+                              "name": "[128] Seaside Sparrow / 海滨雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[128] Seaside Sparrow / 海滨雀鹀 (1)"
+                            }
+                          ],
+                          "species_count": 6,
+                          "display_name": "Higher taxon / 高级分类单元 (6)"
+                        },
+                        {
+                          "id": 385,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 125,
+                              "name": "[125] Lincoln Sparrow / 林肯雀鹀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[125] Lincoln Sparrow / 林肯雀鹀 (1)"
+                            },
+                            {
+                              "id": 129,
+                              "name": "[129] Song Sparrow / 歌雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[129] Song Sparrow / 歌雀 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Higher taxon / 高级分类单元 (2)"
+                        },
+                        {
+                          "id": 386,
+                          "name": "Parent of Spizelloides arborea / Spizelloides arborea的父级",
+                          "children": [
+                            {
+                              "id": 130,
+                              "name": "[130] Tree Sparrow / 美洲树雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[130] Tree Sparrow / 美洲树雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Spizelloides arborea / Spizelloides arborea的父级 (1)"
+                        },
+                        {
+                          "id": 387,
+                          "name": "Parent of Passerella iliaca / Passerella iliaca的父级",
+                          "children": [
+                            {
+                              "id": 120,
+                              "name": "[120] Fox Sparrow / 狐雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[120] Fox Sparrow / 狐雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Passerella iliaca / Passerella iliaca的父级 (1)"
+                        }
+                      ],
+                      "species_count": 23,
+                      "display_name": "Xanthocephalus / 黄头鹂属 (23)"
+                    },
+                    {
+                      "id": 332,
+                      "name": "Certhiidae / 旋木雀科",
+                      "children": [
+                        {
+                          "id": 201,
+                          "name": "Cuculiformes / 鹃形目",
+                          "children": [
+                            {
+                              "id": 161,
+                              "name": "[161] Blue winged Warbler / 蓝翅林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[161] Blue winged Warbler / 蓝翅林莺 (1)"
+                            },
+                            {
+                              "id": 166,
+                              "name": "[166] Golden winged Warbler / 金翅林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[166] Golden winged Warbler / 金翅林莺 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Cuculiformes / 鹃形目 (2)"
+                        },
+                        {
+                          "id": 218,
+                          "name": "Vermivora / 虫莺属",
+                          "children": [
+                            {
+                              "id": 181,
+                              "name": "[181] Worm eating Warbler / 蠕虫森莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[181] Worm eating Warbler / 蠕虫森莺 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Vermivora / 虫莺属 (1)"
+                        },
+                        {
+                          "id": 300,
+                          "name": "Ammodramus / 草雀属",
+                          "children": [
+                            {
+                              "id": 178,
+                              "name": "[178] Swainson Warbler / 斯氏林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[178] Swainson Warbler / 斯氏林莺 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Ammodramus / 草雀属 (1)"
+                        },
+                        {
+                          "id": 341,
+                          "name": "Bombycillidae / 太平鸟科",
+                          "children": [
+                            {
+                              "id": 162,
+                              "name": "[162] Canada Warbler / 加拿大林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[162] Canada Warbler / 加拿大林莺 (1)"
+                            },
+                            {
+                              "id": 180,
+                              "name": "[180] Wilson Warbler / 威尔逊林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[180] Wilson Warbler / 威尔逊林莺 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Bombycillidae / 太平鸟科 (2)"
+                        },
+                        {
+                          "id": 357,
+                          "name": "Parkesia / 北水鸫属",
+                          "children": [
+                            {
+                              "id": 99,
+                              "name": "[099] Ovenbird / 灶鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[099] Ovenbird / 灶鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parkesia / 北水鸫属 (1)"
+                        },
+                        {
+                          "id": 365,
+                          "name": "Caprimulgidae / 夜鹰科",
+                          "children": [
+                            {
+                              "id": 159,
+                              "name": "[159] Black and white Warbler / 黑白森莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[159] Black and white Warbler / 黑白森莺 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Caprimulgidae / 夜鹰科 (1)"
+                        },
+                        {
+                          "id": 391,
+                          "name": "Parent of Protonotaria citrea / Protonotaria citrea的父级",
+                          "children": [
+                            {
+                              "id": 177,
+                              "name": "[177] Prothonotary Warbler / 蛋白森莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[177] Prothonotary Warbler / 蛋白森莺 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Protonotaria citrea / Protonotaria citrea的父级 (1)"
+                        },
+                        {
+                          "id": 397,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 172,
+                              "name": "[172] Nashville Warbler / 纳氏林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[172] Nashville Warbler / 纳氏林莺 (1)"
+                            },
+                            {
+                              "id": 173,
+                              "name": "[173] Orange crowned Warbler / 橙冠林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[173] Orange crowned Warbler / 橙冠林莺 (1)"
+                            },
+                            {
+                              "id": 179,
+                              "name": "[179] Tennessee Warbler / 田纳西林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[179] Tennessee Warbler / 田纳西林莺 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Higher taxon / 高级分类单元 (3)"
+                        },
+                        {
+                          "id": 405,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 109,
+                              "name": "[109] American Redstart / 美洲林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[109] American Redstart / 美洲林莺 (1)"
+                            },
+                            {
+                              "id": 158,
+                              "name": "[158] Bay breasted Warbler / 栗胁林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[158] Bay breasted Warbler / 栗胁林莺 (1)"
+                            },
+                            {
+                              "id": 160,
+                              "name": "[160] Black throated Blue Warbler / 黑喉蓝林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[160] Black throated Blue Warbler / 黑喉蓝林莺 (1)"
+                            },
+                            {
+                              "id": 163,
+                              "name": "[163] Cape May Warbler / 角蜂林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[163] Cape May Warbler / 角蜂林莺 (1)"
+                            },
+                            {
+                              "id": 164,
+                              "name": "[164] Cerulean Warbler / 蔚蓝林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[164] Cerulean Warbler / 蔚蓝林莺 (1)"
+                            },
+                            {
+                              "id": 165,
+                              "name": "[165] Chestnut sided Warbler / 栗侧林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[165] Chestnut sided Warbler / 栗侧林莺 (1)"
+                            },
+                            {
+                              "id": 167,
+                              "name": "[167] Hooded Warbler / 黑头林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[167] Hooded Warbler / 黑头林莺 (1)"
+                            },
+                            {
+                              "id": 169,
+                              "name": "[169] Magnolia Warbler / 木兰林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[169] Magnolia Warbler / 木兰林莺 (1)"
+                            },
+                            {
+                              "id": 171,
+                              "name": "[171] Myrtle Warbler / 黄腰林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[171] Myrtle Warbler / 黄腰林莺 (1)"
+                            },
+                            {
+                              "id": 174,
+                              "name": "[174] Palm Warbler / 棕榈林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[174] Palm Warbler / 棕榈林莺 (1)"
+                            },
+                            {
+                              "id": 175,
+                              "name": "[175] Pine Warbler / 松林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[175] Pine Warbler / 松林莺 (1)"
+                            },
+                            {
+                              "id": 176,
+                              "name": "[176] Prairie Warbler / 草原林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[176] Prairie Warbler / 草原林莺 (1)"
+                            },
+                            {
+                              "id": 182,
+                              "name": "[182] Yellow Warbler / 黄林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[182] Yellow Warbler / 黄林莺 (1)"
+                            }
+                          ],
+                          "species_count": 13,
+                          "display_name": "Higher taxon / 高级分类单元 (13)"
+                        },
+                        {
+                          "id": 408,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 168,
+                              "name": "[168] Kentucky Warbler / 肯塔基林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[168] Kentucky Warbler / 肯塔基林莺 (1)"
+                            },
+                            {
+                              "id": 170,
+                              "name": "[170] Mourning Warbler / 哀林莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[170] Mourning Warbler / 哀林莺 (1)"
+                            },
+                            {
+                              "id": 200,
+                              "name": "[200] Common Yellowthroat / 黄喉地莺",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[200] Common Yellowthroat / 黄喉地莺 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Higher taxon / 高级分类单元 (3)"
+                        },
+                        {
+                          "id": 418,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 183,
+                              "name": "[183] Northern Waterthrush / 北水鸫",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[183] Northern Waterthrush / 北水鸫 (1)"
+                            },
+                            {
+                              "id": 184,
+                              "name": "[184] Louisiana Waterthrush / 路易斯安那水鸫",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[184] Louisiana Waterthrush / 路易斯安那水鸫 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Higher taxon / 高级分类单元 (2)"
+                        }
+                      ],
+                      "species_count": 30,
+                      "display_name": "Certhiidae / 旋木雀科 (30)"
+                    }
+                  ],
+                  "species_count": 85,
+                  "display_name": "Thryomanes / 贝氏鹪鹩属 (85)"
+                },
+                {
+                  "id": 333,
+                  "name": "Colaptes / 扑翅䴕属",
+                  "children": [
+                    {
+                      "id": 334,
+                      "name": "Tyranni / 阔嘴亚目",
+                      "children": [
+                        {
+                          "id": 320,
+                          "name": "Alcae / 海雀亚目",
+                          "children": [
+                            {
+                              "id": 18,
+                              "name": "[018] Spotted Catbird / 斑猫鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[018] Spotted Catbird / 斑猫鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Alcae / 海雀亚目 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Tyranni / 阔嘴亚目 (1)"
+                    }
+                  ],
+                  "species_count": 1,
+                  "display_name": "Colaptes / 扑翅䴕属 (1)"
+                },
+                {
+                  "id": 360,
+                  "name": "Icterus / 黄鹂属",
+                  "children": [
+                    {
+                      "id": 205,
+                      "name": "Tyrannus / 王霸鹟属",
+                      "children": [
+                        {
+                          "id": 206,
+                          "name": "Empidonax / 姬霸鹟属",
+                          "children": [
+                            {
+                              "id": 111,
+                              "name": "[111] Loggerhead Shrike / 大灰伯劳",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[111] Loggerhead Shrike / 大灰伯劳 (1)"
+                            },
+                            {
+                              "id": 112,
+                              "name": "[112] Great Grey Shrike / 灰伯劳",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[112] Great Grey Shrike / 灰伯劳 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Empidonax / 姬霸鹟属 (2)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Tyrannus / 王霸鹟属 (2)"
+                    },
+                    {
+                      "id": 250,
+                      "name": "Piciformes / 啄木鸟目",
+                      "children": [
+                        {
+                          "id": 251,
+                          "name": "Gaviiformes / 潜鸟目",
+                          "children": [
+                            {
+                              "id": 29,
+                              "name": "[029] American Crow / 美洲鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[029] American Crow / 美洲鸦 (1)"
+                            },
+                            {
+                              "id": 30,
+                              "name": "[030] Fish Crow / 鱼鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[030] Fish Crow / 鱼鸦 (1)"
+                            },
+                            {
+                              "id": 107,
+                              "name": "[107] Common Raven / 渡鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[107] Common Raven / 渡鸦 (1)"
+                            },
+                            {
+                              "id": 108,
+                              "name": "[108] White necked Raven / 白颈渡鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[108] White necked Raven / 白颈渡鸦 (1)"
+                            }
+                          ],
+                          "species_count": 4,
+                          "display_name": "Gaviiformes / 潜鸟目 (4)"
+                        },
+                        {
+                          "id": 252,
+                          "name": "Suliformes / 鲣鸟目",
+                          "children": [
+                            {
+                              "id": 74,
+                              "name": "[074] Florida Jay / 佛罗里达灌丛鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[074] Florida Jay / 佛罗里达灌丛鸦 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Suliformes / 鲣鸟目 (1)"
+                        },
+                        {
+                          "id": 253,
+                          "name": "Pelecaniformes / 鹈形目",
+                          "children": [
+                            {
+                              "id": 75,
+                              "name": "[075] Green Jay / 绿鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[075] Green Jay / 绿鸦 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Pelecaniformes / 鹈形目 (1)"
+                        },
+                        {
+                          "id": 254,
+                          "name": "Passeroidea / 雀总科",
+                          "children": [
+                            {
+                              "id": 73,
+                              "name": "[073] Blue Jay / 冠蓝鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[073] Blue Jay / 冠蓝鸦 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Passeroidea / 雀总科 (1)"
+                        },
+                        {
+                          "id": 255,
+                          "name": "Cardinalidae / 红雀科",
+                          "children": [
+                            {
+                              "id": 93,
+                              "name": "[093] Clark Nutcracker / 星鸦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[093] Clark Nutcracker / 星鸦 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Cardinalidae / 红雀科 (1)"
+                        }
+                      ],
+                      "species_count": 8,
+                      "display_name": "Piciformes / 啄木鸟目 (8)"
+                    },
+                    {
+                      "id": 413,
+                      "name": "Parent of Ptilonorhynchidae / 园丁鸟科的父级",
+                      "children": [
+                        {
+                          "id": 222,
+                          "name": "Ptilonorhynchidae / 园丁鸟科",
+                          "children": [
+                            {
+                              "id": 151,
+                              "name": "[151] Black capped Vireo / 黑头绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[151] Black capped Vireo / 黑头绿鹃 (1)"
+                            },
+                            {
+                              "id": 152,
+                              "name": "[152] Blue headed Vireo / 蓝头绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[152] Blue headed Vireo / 蓝头绿鹃 (1)"
+                            },
+                            {
+                              "id": 153,
+                              "name": "[153] Philadelphia Vireo / 费城绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[153] Philadelphia Vireo / 费城绿鹃 (1)"
+                            },
+                            {
+                              "id": 154,
+                              "name": "[154] Red eyed Vireo / 红眼绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[154] Red eyed Vireo / 红眼绿鹃 (1)"
+                            },
+                            {
+                              "id": 155,
+                              "name": "[155] Warbling Vireo / 莺绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[155] Warbling Vireo / 莺绿鹃 (1)"
+                            },
+                            {
+                              "id": 156,
+                              "name": "[156] White eyed Vireo / 白眼绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[156] White eyed Vireo / 白眼绿鹃 (1)"
+                            },
+                            {
+                              "id": 157,
+                              "name": "[157] Yellow throated Vireo / 黄喉绿鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[157] Yellow throated Vireo / 黄喉绿鹃 (1)"
+                            }
+                          ],
+                          "species_count": 7,
+                          "display_name": "Ptilonorhynchidae / 园丁鸟科 (7)"
+                        }
+                      ],
+                      "species_count": 7,
+                      "display_name": "Parent of Ptilonorhynchidae / 园丁鸟科的父级 (7)"
+                    }
+                  ],
+                  "species_count": 17,
+                  "display_name": "Icterus / 黄鹂属 (17)"
+                },
+                {
+                  "id": 361,
+                  "name": "Quiscalus / 拟八哥属",
+                  "children": [
+                    {
+                      "id": 313,
+                      "name": "Laridae / 鸥科",
+                      "children": [
+                        {
+                          "id": 221,
+                          "name": "Phoebetria / 乌信天翁属",
+                          "children": [
+                            {
+                              "id": 198,
+                              "name": "[198] Rock Wren / 岩鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[198] Rock Wren / 岩鹪鹩 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Phoebetria / 乌信天翁属 (1)"
+                        },
+                        {
+                          "id": 301,
+                          "name": "Junco / 灯草鹀属",
+                          "children": [
+                            {
+                              "id": 194,
+                              "name": "[194] Cactus Wren / 仙人掌鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[194] Cactus Wren / 仙人掌鹪鹩 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Junco / 灯草鹀属 (1)"
+                        },
+                        {
+                          "id": 314,
+                          "name": "Larinae",
+                          "children": [
+                            {
+                              "id": 197,
+                              "name": "[197] Marsh Wren / 沼泽鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[197] Marsh Wren / 沼泽鹪鹩 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Larinae (1)"
+                        },
+                        {
+                          "id": 315,
+                          "name": "Sterninae",
+                          "children": [
+                            {
+                              "id": 196,
+                              "name": "[196] House Wren / 家鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[196] House Wren / 家鹪鹩 (1)"
+                            },
+                            {
+                              "id": 199,
+                              "name": "[199] Winter Wren / 冬鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[199] Winter Wren / 冬鹪鹩 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Sterninae (2)"
+                        },
+                        {
+                          "id": 316,
+                          "name": "Helmitheros",
+                          "children": [
+                            {
+                              "id": 193,
+                              "name": "[193] Bewick Wren / 贝氏鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[193] Bewick Wren / 贝氏鹪鹩 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Helmitheros (1)"
+                        },
+                        {
+                          "id": 317,
+                          "name": "Seiurus",
+                          "children": [
+                            {
+                              "id": 195,
+                              "name": "[195] Carolina Wren / 卡罗莱纳鹪鹩",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[195] Carolina Wren / 卡罗莱纳鹪鹩 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Seiurus (1)"
+                        }
+                      ],
+                      "species_count": 7,
+                      "display_name": "Laridae / 鸥科 (7)"
+                    },
+                    {
+                      "id": 358,
+                      "name": "Leiothlypis",
+                      "children": [
+                        {
+                          "id": 359,
+                          "name": "Agelaius / 红翅鸫属",
+                          "children": [
+                            {
+                              "id": 28,
+                              "name": "[028] Brown Creeper / 褐旋木雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[028] Brown Creeper / 褐旋木雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Agelaius / 红翅鸫属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Leiothlypis (1)"
+                    }
+                  ],
+                  "species_count": 8,
+                  "display_name": "Quiscalus / 拟八哥属 (8)"
+                },
+                {
+                  "id": 362,
+                  "name": "Leucosticte / 朱雀属",
+                  "children": [
+                    {
+                      "id": 283,
+                      "name": "Pagophila / 象牙鸥属",
+                      "children": [
+                        {
+                          "id": 284,
+                          "name": "Amphispiza",
+                          "children": [
+                            {
+                              "id": 135,
+                              "name": "[135] Bank Swallow / 沙燕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[135] Bank Swallow / 沙燕 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Amphispiza (1)"
+                        },
+                        {
+                          "id": 285,
+                          "name": "Ceryle / 斑鱼狗属",
+                          "children": [
+                            {
+                              "id": 137,
+                              "name": "[137] Cliff Swallow / 崖燕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[137] Cliff Swallow / 崖燕 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Ceryle / 斑鱼狗属 (1)"
+                        },
+                        {
+                          "id": 286,
+                          "name": "Hesperiphona",
+                          "children": [
+                            {
+                              "id": 136,
+                              "name": "[136] Barn Swallow / 家燕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[136] Barn Swallow / 家燕 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Hesperiphona (1)"
+                        },
+                        {
+                          "id": 287,
+                          "name": "Chloroceryle / 绿鱼狗属",
+                          "children": [
+                            {
+                              "id": 138,
+                              "name": "[138] Tree Swallow / 树燕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[138] Tree Swallow / 树燕 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Chloroceryle / 绿鱼狗属 (1)"
+                        }
+                      ],
+                      "species_count": 4,
+                      "display_name": "Pagophila / 象牙鸥属 (4)"
+                    }
+                  ],
+                  "species_count": 4,
+                  "display_name": "Leucosticte / 朱雀属 (4)"
+                }
+              ],
+              "species_count": 122,
+              "display_name": "Pelecanus / 鹈鹕属 (122)"
+            }
+          ],
+          "species_count": 133,
+          "display_name": "Halcyon (133)"
+        },
+        {
+          "id": 349,
+          "name": "Stercorarius / 贼鸥属",
+          "children": [
+            {
+              "id": 374,
+              "name": "Leuconotopicus",
+              "children": [
+                {
+                  "id": 235,
+                  "name": "Sittidae / 鳾科",
+                  "children": [
+                    {
+                      "id": 236,
+                      "name": "Sitta / 鳾属",
+                      "children": [
+                        {
+                          "id": 345,
+                          "name": "Procellariidae / 鹱科",
+                          "children": [
+                            {
+                              "id": 83,
+                              "name": "[083] White breasted Kingfisher / 白胸翡翠",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[083] White breasted Kingfisher / 白胸翡翠 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Procellariidae / 鹱科 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Sitta / 鳾属 (1)"
+                    },
+                    {
+                      "id": 237,
+                      "name": "Corvoidea",
+                      "children": [
+                        {
+                          "id": 217,
+                          "name": "Certhia / 旋木雀属",
+                          "children": [
+                            {
+                              "id": 81,
+                              "name": "[081] Pied Kingfisher / 斑翡翠",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[081] Pied Kingfisher / 斑翡翠 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Certhia / 旋木雀属 (1)"
+                        },
+                        {
+                          "id": 288,
+                          "name": "Cistothorus / 沼泽鹪鹩属",
+                          "children": [
+                            {
+                              "id": 79,
+                              "name": "[079] Belted Kingfisher / 斑鱼狗",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[079] Belted Kingfisher / 斑鱼狗 (1)"
+                            },
+                            {
+                              "id": 82,
+                              "name": "[082] Ringed Kingfisher / 冠鱼狗",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[082] Ringed Kingfisher / 冠鱼狗 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Cistothorus / 沼泽鹪鹩属 (2)"
+                        },
+                        {
+                          "id": 411,
+                          "name": "Parent of Chloroceryle americana / Chloroceryle americana的父级",
+                          "children": [
+                            {
+                              "id": 80,
+                              "name": "[080] Green Kingfisher / 绿鱼狗",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[080] Green Kingfisher / 绿鱼狗 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Chloroceryle americana / Chloroceryle americana的父级 (1)"
+                        }
+                      ],
+                      "species_count": 4,
+                      "display_name": "Corvoidea (4)"
+                    }
+                  ],
+                  "species_count": 5,
+                  "display_name": "Sittidae / 鳾科 (5)"
+                }
+              ],
+              "species_count": 5,
+              "display_name": "Leuconotopicus (5)"
+            }
+          ],
+          "species_count": 5,
+          "display_name": "Stercorarius / 贼鸥属 (5)"
+        },
+        {
+          "id": 350,
+          "name": "Tachycineta / 树燕属",
+          "children": [
+            {
+              "id": 256,
+              "name": "Alaudidae",
+              "children": [
+                {
+                  "id": 257,
+                  "name": "Parulidae / 森莺科",
+                  "children": [
+                    {
+                      "id": 210,
+                      "name": "Gaviidae / 潜鸟科",
+                      "children": [
+                        {
+                          "id": 211,
+                          "name": "Gavia / 潜鸟属",
+                          "children": [
+                            {
+                              "id": 189,
+                              "name": "[189] Red bellied Woodpecker / 红腹啄木鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[189] Red bellied Woodpecker / 红腹啄木鸟 (1)"
+                            },
+                            {
+                              "id": 191,
+                              "name": "[191] Red headed Woodpecker / 红头啄木鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[191] Red headed Woodpecker / 红头啄木鸟 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Gavia / 潜鸟属 (2)"
+                        },
+                        {
+                          "id": 212,
+                          "name": "Colibri / 紫耳蜂鸟属",
+                          "children": [
+                            {
+                              "id": 190,
+                              "name": "[190] Red cockaded Woodpecker / 红冠啄木鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[190] Red cockaded Woodpecker / 红冠啄木鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Colibri / 紫耳蜂鸟属 (1)"
+                        },
+                        {
+                          "id": 213,
+                          "name": "Dolichonyx / 稻鹂属",
+                          "children": [
+                            {
+                              "id": 187,
+                              "name": "[187] American Three toed Woodpecker / 美洲三趾啄木鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[187] American Three toed Woodpecker / 美洲三趾啄木鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Dolichonyx / 稻鹂属 (1)"
+                        },
+                        {
+                          "id": 214,
+                          "name": "Cardellina / 红脸森莺属",
+                          "children": [
+                            {
+                              "id": 192,
+                              "name": "[192] Downy Woodpecker / 绒啄木鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[192] Downy Woodpecker / 绒啄木鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Cardellina / 红脸森莺属 (1)"
+                        }
+                      ],
+                      "species_count": 5,
+                      "display_name": "Gaviidae / 潜鸟科 (5)"
+                    },
+                    {
+                      "id": 321,
+                      "name": "Alcidae / 海雀科",
+                      "children": [
+                        {
+                          "id": 322,
+                          "name": "Troglodytidae / 鹪鹩科",
+                          "children": [
+                            {
+                              "id": 36,
+                              "name": "[036] Northern Flicker / 北扑翅䴕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[036] Northern Flicker / 北扑翅䴕 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Troglodytidae / 鹪鹩科 (1)"
+                        },
+                        {
+                          "id": 323,
+                          "name": "Thryothorus",
+                          "children": [
+                            {
+                              "id": 188,
+                              "name": "[188] Pileated Woodpecker / 冠红啄木鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[188] Pileated Woodpecker / 冠红啄木鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Thryothorus (1)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Alcidae / 海雀科 (2)"
+                    }
+                  ],
+                  "species_count": 7,
+                  "display_name": "Parulidae / 森莺科 (7)"
+                }
+              ],
+              "species_count": 7,
+              "display_name": "Alaudidae (7)"
+            }
+          ],
+          "species_count": 7,
+          "display_name": "Tachycineta / 树燕属 (7)"
+        }
+      ],
+      "species_count": 145,
+      "display_name": "Stercorariidae / 贼鸥科 (145)"
+    },
+    {
+      "id": 404,
+      "name": "Higher taxon / 高级分类单元",
+      "children": [
+        {
+          "id": 290,
+          "name": "Caprimulgus / 夜鹰属",
+          "children": [
+            {
+              "id": 291,
+              "name": "Crotophaga / 犀鹃属",
+              "children": [
+                {
+                  "id": 346,
+                  "name": "Fulmarus / 暴风鹱属",
+                  "children": [
+                    {
+                      "id": 347,
+                      "name": "Lamprotornis",
+                      "children": [
+                        {
+                          "id": 229,
+                          "name": "Alcedinidae / 翠鸟科",
+                          "children": [
+                            {
+                              "id": 70,
+                              "name": "[070] Green Violetear / 绿紫耳蜂鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[070] Green Violetear / 绿紫耳蜂鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Alcedinidae / 翠鸟科 (1)"
+                        },
+                        {
+                          "id": 269,
+                          "name": "Fregatidae / 军舰鸟科",
+                          "children": [
+                            {
+                              "id": 68,
+                              "name": "[068] Ruby throated Hummingbird / 红喉蜂鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[068] Ruby throated Hummingbird / 红喉蜂鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Fregatidae / 军舰鸟科 (1)"
+                        },
+                        {
+                          "id": 394,
+                          "name": "Parent of Selasphorus rufus / Selasphorus rufus的父级",
+                          "children": [
+                            {
+                              "id": 69,
+                              "name": "[069] Rufous Hummingbird / 棕煌蜂鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[069] Rufous Hummingbird / 棕煌蜂鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Selasphorus rufus / Selasphorus rufus的父级 (1)"
+                        },
+                        {
+                          "id": 395,
+                          "name": "Parent of Calypte anna / Calypte anna的父级",
+                          "children": [
+                            {
+                              "id": 67,
+                              "name": "[067] Anna Hummingbird / 安娜蜂鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[067] Anna Hummingbird / 安娜蜂鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Calypte anna / Calypte anna的父级 (1)"
+                        }
+                      ],
+                      "species_count": 4,
+                      "display_name": "Lamprotornis (4)"
+                    }
+                  ],
+                  "species_count": 4,
+                  "display_name": "Fulmarus / 暴风鹱属 (4)"
+                }
+              ],
+              "species_count": 4,
+              "display_name": "Crotophaga / 犀鹃属 (4)"
+            }
+          ],
+          "species_count": 4,
+          "display_name": "Caprimulgus / 夜鹰属 (4)"
+        },
+        {
+          "id": 302,
+          "name": "Passerculus / 稀树草雀属",
+          "children": [
+            {
+              "id": 303,
+              "name": "Spizella / 雀鹀属",
+              "children": [
+                {
+                  "id": 309,
+                  "name": "Passeri / 鸣禽亚目",
+                  "children": [
+                    {
+                      "id": 412,
+                      "name": "Higher taxon / 高级分类单元",
+                      "children": [
+                        {
+                          "id": 92,
+                          "name": "[092] Nighthawk / 夜鹰",
+                          "children": [],
+                          "species_count": 1,
+                          "display_name": "[092] Nighthawk / 夜鹰 (1)"
+                        },
+                        {
+                          "id": 399,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 22,
+                              "name": "[022] Chuck will Widow / 卡罗莱纳夜鹰",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[022] Chuck will Widow / 卡罗莱纳夜鹰 (1)"
+                            },
+                            {
+                              "id": 105,
+                              "name": "[105] Whip poor Will / 三声夜鹰",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[105] Whip poor Will / 三声夜鹰 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Higher taxon / 高级分类单元 (2)"
+                        }
+                      ],
+                      "species_count": 3,
+                      "display_name": "Higher taxon / 高级分类单元 (3)"
+                    }
+                  ],
+                  "species_count": 3,
+                  "display_name": "Passeri / 鸣禽亚目 (3)"
+                }
+              ],
+              "species_count": 3,
+              "display_name": "Spizella / 雀鹀属 (3)"
+            }
+          ],
+          "species_count": 3,
+          "display_name": "Passerculus / 稀树草雀属 (3)"
+        }
+      ],
+      "species_count": 7,
+      "display_name": "Higher taxon / 高级分类单元 (7)"
+    },
+    {
+      "id": 415,
+      "name": "Higher taxon / 高级分类单元",
+      "children": [
+        {
+          "id": 258,
+          "name": "Passeridae",
+          "children": [
+            {
+              "id": 259,
+              "name": "Icteridae / 拟鹂科",
+              "children": [
+                {
+                  "id": 277,
+                  "name": "Corvus / 鸦属",
+                  "children": [
+                    {
+                      "id": 318,
+                      "name": "Aethia / 海雀属",
+                      "children": [
+                        {
+                          "id": 44,
+                          "name": "[044] Frigatebird / 军舰鸟",
+                          "children": [],
+                          "species_count": 1,
+                          "display_name": "[044] Frigatebird / 军舰鸟 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Aethia / 海雀属 (1)"
+                    }
+                  ],
+                  "species_count": 1,
+                  "display_name": "Corvus / 鸦属 (1)"
+                }
+              ],
+              "species_count": 1,
+              "display_name": "Icteridae / 拟鹂科 (1)"
+            },
+            {
+              "id": 260,
+              "name": "Fringillidae / 燕雀科",
+              "children": [
+                {
+                  "id": 396,
+                  "name": "Parent of Sturnella / 草地鹨属的父级",
+                  "children": [
+                    {
+                      "id": 215,
+                      "name": "Sturnella / 草地鹨属",
+                      "children": [
+                        {
+                          "id": 216,
+                          "name": "Picoides / 啄木鸟属",
+                          "children": [
+                            {
+                              "id": 23,
+                              "name": "[023] Brandt Cormorant / 布氏鸬鹚",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[023] Brandt Cormorant / 布氏鸬鹚 (1)"
+                            },
+                            {
+                              "id": 24,
+                              "name": "[024] Red faced Cormorant / 红脸鸬鹚",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[024] Red faced Cormorant / 红脸鸬鹚 (1)"
+                            },
+                            {
+                              "id": 25,
+                              "name": "[025] Pelagic Cormorant / 海鸬鹚",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[025] Pelagic Cormorant / 海鸬鹚 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Picoides / 啄木鸟属 (3)"
+                        }
+                      ],
+                      "species_count": 3,
+                      "display_name": "Sturnella / 草地鹨属 (3)"
+                    }
+                  ],
+                  "species_count": 3,
+                  "display_name": "Parent of Sturnella / 草地鹨属的父级 (3)"
+                }
+              ],
+              "species_count": 3,
+              "display_name": "Fringillidae / 燕雀科 (3)"
+            }
+          ],
+          "species_count": 4,
+          "display_name": "Passeridae (4)"
+        },
+        {
+          "id": 281,
+          "name": "Aphelocoma / 灌丛鸦属",
+          "children": [
+            {
+              "id": 282,
+              "name": "Podiceps / 鸊鷉属",
+              "children": [
+                {
+                  "id": 393,
+                  "name": "Parent of Vireonidae / 绿鹃科的父级",
+                  "children": [
+                    {
+                      "id": 226,
+                      "name": "Vireonidae / 绿鹃科",
+                      "children": [
+                        {
+                          "id": 227,
+                          "name": "Vireo / 绿鹃属",
+                          "children": [
+                            {
+                              "id": 100,
+                              "name": "[100] Brown Pelican / 褐鹈鹕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[100] Brown Pelican / 褐鹈鹕 (1)"
+                            },
+                            {
+                              "id": 101,
+                              "name": "[101] White Pelican / 白鹈鹕",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[101] White Pelican / 白鹈鹕 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Vireo / 绿鹃属 (2)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Vireonidae / 绿鹃科 (2)"
+                    }
+                  ],
+                  "species_count": 2,
+                  "display_name": "Parent of Vireonidae / 绿鹃科的父级 (2)"
+                }
+              ],
+              "species_count": 2,
+              "display_name": "Podiceps / 鸊鷉属 (2)"
+            }
+          ],
+          "species_count": 2,
+          "display_name": "Aphelocoma / 灌丛鸦属 (2)"
+        },
+        {
+          "id": 363,
+          "name": "Lanius / 伯劳属",
+          "children": [
+            {
+              "id": 208,
+              "name": "Myiarchus / 冠霸鹟属",
+              "children": [
+                {
+                  "id": 209,
+                  "name": "Campylorhynchus / 仙人掌鹪鹩属",
+                  "children": [
+                    {
+                      "id": 375,
+                      "name": "Archilochus / 红喉蜂鸟属",
+                      "children": [
+                        {
+                          "id": 417,
+                          "name": "Parent of Podilymbus podiceps / Podilymbus podiceps的父级",
+                          "children": [
+                            {
+                              "id": 52,
+                              "name": "[052] Pied billed Grebe / 斑嘴鸊鷉",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[052] Pied billed Grebe / 斑嘴鸊鷉 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Podilymbus podiceps / Podilymbus podiceps的父级 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Archilochus / 红喉蜂鸟属 (1)"
+                    },
+                    {
+                      "id": 376,
+                      "name": "Selasphorus / 红蜂鸟属",
+                      "children": [
+                        {
+                          "id": 402,
+                          "name": "Parent of Aechmophorus occidentalis / Aechmophorus occidentalis的父级",
+                          "children": [
+                            {
+                              "id": 53,
+                              "name": "[053] Western Grebe / 西鸊鷉",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[053] Western Grebe / 西鸊鷉 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Aechmophorus occidentalis / Aechmophorus occidentalis的父级 (1)"
+                        },
+                        {
+                          "id": 403,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 50,
+                              "name": "[050] Eared Grebe / 黑颈鸊鷉",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[050] Eared Grebe / 黑颈鸊鷉 (1)"
+                            },
+                            {
+                              "id": 51,
+                              "name": "[051] Horned Grebe / 角鸊鷉",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[051] Horned Grebe / 角鸊鷉 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Higher taxon / 高级分类单元 (2)"
+                        }
+                      ],
+                      "species_count": 3,
+                      "display_name": "Selasphorus / 红蜂鸟属 (3)"
+                    }
+                  ],
+                  "species_count": 4,
+                  "display_name": "Campylorhynchus / 仙人掌鹪鹩属 (4)"
+                }
+              ],
+              "species_count": 4,
+              "display_name": "Myiarchus / 冠霸鹟属 (4)"
+            }
+          ],
+          "species_count": 4,
+          "display_name": "Lanius / 伯劳属 (4)"
+        },
+        {
+          "id": 366,
+          "name": "Phalacrocorax / 鸬鹚属",
+          "children": [
+            {
+              "id": 279,
+              "name": "Cyanocorax / 绿鸦属",
+              "children": [
+                {
+                  "id": 223,
+                  "name": "Ailuroedus / 猫鸟属",
+                  "children": [
+                    {
+                      "id": 224,
+                      "name": "Podicipediformes / 鸊鷉目",
+                      "children": [
+                        {
+                          "id": 392,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 71,
+                              "name": "[071] Long tailed Jaeger / 长尾贼鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[071] Long tailed Jaeger / 长尾贼鸥 (1)"
+                            },
+                            {
+                              "id": 72,
+                              "name": "[072] Pomarine Jaeger / 中贼鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[072] Pomarine Jaeger / 中贼鸥 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Higher taxon / 高级分类单元 (2)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Podicipediformes / 鸊鷉目 (2)"
+                    }
+                  ],
+                  "species_count": 2,
+                  "display_name": "Ailuroedus / 猫鸟属 (2)"
+                },
+                {
+                  "id": 274,
+                  "name": "Euphagus / 拟鹂属",
+                  "children": [
+                    {
+                      "id": 275,
+                      "name": "Troglodytes / 鹪鹩属",
+                      "children": [
+                        {
+                          "id": 263,
+                          "name": "Carduelis / 金翅雀属",
+                          "children": [
+                            {
+                              "id": 147,
+                              "name": "[147] Least Tern / 小燕鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[147] Least Tern / 小燕鸥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Carduelis / 金翅雀属 (1)"
+                        },
+                        {
+                          "id": 289,
+                          "name": "Caprimulginae",
+                          "children": [
+                            {
+                              "id": 141,
+                              "name": "[141] Artic Tern / 北极燕鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[141] Artic Tern / 北极燕鸥 (1)"
+                            },
+                            {
+                              "id": 144,
+                              "name": "[144] Common Tern / 普通燕鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[144] Common Tern / 普通燕鸥 (1)"
+                            },
+                            {
+                              "id": 146,
+                              "name": "[146] Forsters Tern / 福氏燕鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[146] Forsters Tern / 福氏燕鸥 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Caprimulginae (3)"
+                        },
+                        {
+                          "id": 352,
+                          "name": "Sternula",
+                          "children": [
+                            {
+                              "id": 143,
+                              "name": "[143] Caspian Tern / 红燕鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[143] Caspian Tern / 红燕鸥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Sternula (1)"
+                        },
+                        {
+                          "id": 370,
+                          "name": "Cerorhinca / 角嘴海雀属",
+                          "children": [
+                            {
+                              "id": 142,
+                              "name": "[142] Black Tern / 黑浮鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[142] Black Tern / 黑浮鸥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Cerorhinca / 角嘴海雀属 (1)"
+                        },
+                        {
+                          "id": 409,
+                          "name": "Parent of Thalasseus elegans / Thalasseus elegans的父级",
+                          "children": [
+                            {
+                              "id": 145,
+                              "name": "[145] Elegant Tern / 凤头燕鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[145] Elegant Tern / 凤头燕鸥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Thalasseus elegans / Thalasseus elegans的父级 (1)"
+                        }
+                      ],
+                      "species_count": 7,
+                      "display_name": "Troglodytes / 鹪鹩属 (7)"
+                    },
+                    {
+                      "id": 276,
+                      "name": "Salpinctes",
+                      "children": [
+                        {
+                          "id": 388,
+                          "name": "Higher taxon / 高级分类单元",
+                          "children": [
+                            {
+                              "id": 59,
+                              "name": "[059] California Gull / 加州鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[059] California Gull / 加州鸥 (1)"
+                            },
+                            {
+                              "id": 60,
+                              "name": "[060] Glaucous winged Gull / 灰翅鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[060] Glaucous winged Gull / 灰翅鸥 (1)"
+                            },
+                            {
+                              "id": 61,
+                              "name": "[061] Heermann Gull / 黑尾鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[061] Heermann Gull / 黑尾鸥 (1)"
+                            },
+                            {
+                              "id": 62,
+                              "name": "[062] Herring Gull / 银鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[062] Herring Gull / 银鸥 (1)"
+                            },
+                            {
+                              "id": 64,
+                              "name": "[064] Ring billed Gull / 环嘴鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[064] Ring billed Gull / 环嘴鸥 (1)"
+                            },
+                            {
+                              "id": 65,
+                              "name": "[065] Slaty backed Gull / 黑背鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[065] Slaty backed Gull / 黑背鸥 (1)"
+                            },
+                            {
+                              "id": 66,
+                              "name": "[066] Western Gull / 西鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[066] Western Gull / 西鸥 (1)"
+                            }
+                          ],
+                          "species_count": 7,
+                          "display_name": "Higher taxon / 高级分类单元 (7)"
+                        },
+                        {
+                          "id": 389,
+                          "name": "Parent of Pagophila eburnea / Pagophila eburnea的父级",
+                          "children": [
+                            {
+                              "id": 63,
+                              "name": "[063] Ivory Gull / 象牙鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[063] Ivory Gull / 象牙鸥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Pagophila eburnea / Pagophila eburnea的父级 (1)"
+                        },
+                        {
+                          "id": 390,
+                          "name": "Parent of Rissa brevirostris / Rissa brevirostris的父级",
+                          "children": [
+                            {
+                              "id": 84,
+                              "name": "[084] Red legged Kittiwake / 红脚三趾鸥",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[084] Red legged Kittiwake / 红脚三趾鸥 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Parent of Rissa brevirostris / Rissa brevirostris的父级 (1)"
+                        }
+                      ],
+                      "species_count": 9,
+                      "display_name": "Salpinctes (9)"
+                    }
+                  ],
+                  "species_count": 16,
+                  "display_name": "Euphagus / 拟鹂属 (16)"
+                }
+              ],
+              "species_count": 18,
+              "display_name": "Cyanocorax / 绿鸦属 (18)"
+            },
+            {
+              "id": 367,
+              "name": "Anas / 鸭属",
+              "children": [
+                {
+                  "id": 240,
+                  "name": "Molothrus / 牛鹂属",
+                  "children": [
+                    {
+                      "id": 241,
+                      "name": "Passerina / 蓝鵐属",
+                      "children": [
+                        {
+                          "id": 319,
+                          "name": "Hirundinidae / 燕科",
+                          "children": [
+                            {
+                              "id": 58,
+                              "name": "[058] Pigeon Guillemot / 鸽海鸠",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[058] Pigeon Guillemot / 鸽海鸠 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Hirundinidae / 燕科 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Passerina / 蓝鵐属 (1)"
+                    },
+                    {
+                      "id": 242,
+                      "name": "Fratercula / 海鹦属",
+                      "children": [
+                        {
+                          "id": 225,
+                          "name": "Podicipedidae / 鸊鷉科",
+                          "children": [
+                            {
+                              "id": 5,
+                              "name": "[005] Crested Auklet / 凤头海雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[005] Crested Auklet / 凤头海雀 (1)"
+                            },
+                            {
+                              "id": 6,
+                              "name": "[006] Least Auklet / 小海雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[006] Least Auklet / 小海雀 (1)"
+                            },
+                            {
+                              "id": 7,
+                              "name": "[007] Parakeet Auklet / 长嘴海雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[007] Parakeet Auklet / 长嘴海雀 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Podicipedidae / 鸊鷉科 (3)"
+                        },
+                        {
+                          "id": 304,
+                          "name": "Pooecetes",
+                          "children": [
+                            {
+                              "id": 106,
+                              "name": "[106] Horned Puffin / 角海鹦",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[106] Horned Puffin / 角海鹦 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Pooecetes (1)"
+                        },
+                        {
+                          "id": 311,
+                          "name": "Certhioidea",
+                          "children": [
+                            {
+                              "id": 8,
+                              "name": "[008] Rhinoceros Auklet / 角嘴海雀",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[008] Rhinoceros Auklet / 角嘴海雀 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Certhioidea (1)"
+                        }
+                      ],
+                      "species_count": 5,
+                      "display_name": "Fratercula / 海鹦属 (5)"
+                    }
+                  ],
+                  "species_count": 6,
+                  "display_name": "Molothrus / 牛鹂属 (6)"
+                }
+              ],
+              "species_count": 6,
+              "display_name": "Anas / 鸭属 (6)"
+            }
+          ],
+          "species_count": 24,
+          "display_name": "Phalacrocorax / 鸬鹚属 (24)"
+        },
+        {
+          "id": 380,
+          "name": "Aechmophorus / 䴙䴘属",
+          "children": [
+            {
+              "id": 202,
+              "name": "Cuculidae / 杜鹃科",
+              "children": [
+                {
+                  "id": 203,
+                  "name": "Tyrannidae / 霸鹟科",
+                  "children": [
+                    {
+                      "id": 261,
+                      "name": "Icteriidae",
+                      "children": [
+                        {
+                          "id": 262,
+                          "name": "Passerellidae / 雀鹀科",
+                          "children": [
+                            {
+                              "id": 3,
+                              "name": "[003] Sooty Albatross / 乌信天翁",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[003] Sooty Albatross / 乌信天翁 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Passerellidae / 雀鹀科 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Icteriidae (1)"
+                    },
+                    {
+                      "id": 280,
+                      "name": "Cyanocitta / 冠蓝鸦属",
+                      "children": [
+                        {
+                          "id": 294,
+                          "name": "Hydroprogne",
+                          "children": [
+                            {
+                              "id": 1,
+                              "name": "[001] Black footed Albatross / 黑脚信天翁",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[001] Black footed Albatross / 黑脚信天翁 (1)"
+                            },
+                            {
+                              "id": 2,
+                              "name": "[002] Laysan Albatross / 黑背信天翁",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[002] Laysan Albatross / 黑背信天翁 (1)"
+                            }
+                          ],
+                          "species_count": 2,
+                          "display_name": "Hydroprogne (2)"
+                        }
+                      ],
+                      "species_count": 2,
+                      "display_name": "Cyanocitta / 冠蓝鸦属 (2)"
+                    }
+                  ],
+                  "species_count": 3,
+                  "display_name": "Tyrannidae / 霸鹟科 (3)"
+                },
+                {
+                  "id": 204,
+                  "name": "Pyrocephalus / 朱霸鹟属",
+                  "children": [
+                    {
+                      "id": 243,
+                      "name": "Aves / 鸟纲",
+                      "children": [
+                        {
+                          "id": 268,
+                          "name": "Trochilidae / 蜂鸟科",
+                          "children": [
+                            {
+                              "id": 45,
+                              "name": "[045] Northern Fulmar / 暴风鹱",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[045] Northern Fulmar / 暴风鹱 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Trochilidae / 蜂鸟科 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Aves / 鸟纲 (1)"
+                    }
+                  ],
+                  "species_count": 1,
+                  "display_name": "Pyrocephalus / 朱霸鹟属 (1)"
+                }
+              ],
+              "species_count": 4,
+              "display_name": "Cuculidae / 杜鹃科 (4)"
+            }
+          ],
+          "species_count": 4,
+          "display_name": "Aechmophorus / 䴙䴘属 (4)"
+        },
+        {
+          "id": 416,
+          "name": "Parent of Lophodytes / 冠秋沙鸭属的父级",
+          "children": [
+            {
+              "id": 379,
+              "name": "Lophodytes / 冠秋沙鸭属",
+              "children": [
+                {
+                  "id": 364,
+                  "name": "Spinus / 金翅雀属",
+                  "children": [
+                    {
+                      "id": 219,
+                      "name": "Diomedeidae / 信天翁科",
+                      "children": [
+                        {
+                          "id": 220,
+                          "name": "Phoebastria / 信天翁属",
+                          "children": [
+                            {
+                              "id": 86,
+                              "name": "[086] Pacific Loon / 太平洋潜鸟",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[086] Pacific Loon / 太平洋潜鸟 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Phoebastria / 信天翁属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Diomedeidae / 信天翁科 (1)"
+                    }
+                  ],
+                  "species_count": 1,
+                  "display_name": "Spinus / 金翅雀属 (1)"
+                }
+              ],
+              "species_count": 1,
+              "display_name": "Lophodytes / 冠秋沙鸭属 (1)"
+            }
+          ],
+          "species_count": 1,
+          "display_name": "Parent of Lophodytes / 冠秋沙鸭属的父级 (1)"
+        }
+      ],
+      "species_count": 39,
+      "display_name": "Higher taxon / 高级分类单元 (39)"
+    },
+    {
+      "id": 421,
+      "name": "Parent of Cerylinae / Cerylinae的父级",
+      "children": [
+        {
+          "id": 353,
+          "name": "Cerylinae",
+          "children": [
+            {
+              "id": 305,
+              "name": "Pipilo / 斑唧鹀属",
+              "children": [
+                {
+                  "id": 306,
+                  "name": "Zonotrichia / 带鹀属",
+                  "children": [
+                    {
+                      "id": 233,
+                      "name": "Motacillidae",
+                      "children": [
+                        {
+                          "id": 234,
+                          "name": "Anthus / 鹨属",
+                          "children": [
+                            {
+                              "id": 31,
+                              "name": "[031] Black billed Cuckoo / 黑嘴美洲鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[031] Black billed Cuckoo / 黑嘴美洲鹃 (1)"
+                            },
+                            {
+                              "id": 32,
+                              "name": "[032] Mangrove Cuckoo / 红树林美洲鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[032] Mangrove Cuckoo / 红树林美洲鹃 (1)"
+                            },
+                            {
+                              "id": 33,
+                              "name": "[033] Yellow billed Cuckoo / 黄嘴美洲鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[033] Yellow billed Cuckoo / 黄嘴美洲鹃 (1)"
+                            }
+                          ],
+                          "species_count": 3,
+                          "display_name": "Anthus / 鹨属 (3)"
+                        }
+                      ],
+                      "species_count": 3,
+                      "display_name": "Motacillidae (3)"
+                    },
+                    {
+                      "id": 312,
+                      "name": "Muscicapoidea",
+                      "children": [
+                        {
+                          "id": 110,
+                          "name": "[110] Geococcyx / 走鹃",
+                          "children": [],
+                          "species_count": 1,
+                          "display_name": "[110] Geococcyx / 走鹃 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Muscicapoidea (1)"
+                    },
+                    {
+                      "id": 372,
+                      "name": "Melanerpes / 梯啄木鸟属",
+                      "children": [
+                        {
+                          "id": 338,
+                          "name": "Cardinalis / 主红雀属",
+                          "children": [
+                            {
+                              "id": 4,
+                              "name": "[004] Groove billed Ani / 沟嘴犀鹃",
+                              "children": [],
+                              "species_count": 1,
+                              "display_name": "[004] Groove billed Ani / 沟嘴犀鹃 (1)"
+                            }
+                          ],
+                          "species_count": 1,
+                          "display_name": "Cardinalis / 主红雀属 (1)"
+                        }
+                      ],
+                      "species_count": 1,
+                      "display_name": "Melanerpes / 梯啄木鸟属 (1)"
+                    }
+                  ],
+                  "species_count": 5,
+                  "display_name": "Zonotrichia / 带鹀属 (5)"
+                }
+              ],
+              "species_count": 5,
+              "display_name": "Pipilo / 斑唧鹀属 (5)"
+            }
+          ],
+          "species_count": 5,
+          "display_name": "Cerylinae (5)"
+        }
+      ],
+      "species_count": 5,
+      "display_name": "Parent of Cerylinae / Cerylinae的父级 (5)"
+    }
+  ],
+  "species_count": 200,
+  "display_name": "Higher taxon / 高级分类单元 (200)"
+}
